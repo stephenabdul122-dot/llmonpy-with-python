@@ -31,7 +31,7 @@ match the keys in the dictionary exactly.  If a placeholder
 is not found in the dictionary, it is replaced with an empty
 string.  For example:
 
-    `!!variable_name_not_in_dict!!` -> ``
+    `!!variable_name_not_in_dict!!` -> `
 
 
 ## Calling Templates
