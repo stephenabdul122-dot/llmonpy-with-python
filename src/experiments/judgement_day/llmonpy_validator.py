@@ -188,7 +188,7 @@ class GenerateValidationChecklist(LLMonPypeline):
     def execute_step(self, recorder):
         generator_prompt = GenerateValidationChecklistPrompt(self.request_to_validate)
         judgement_prompt = GenerateValidationChecklistPrompt.JudgePrompt(generator_prompt)
-        gar = GenerateAggregateRankStep(generator_prompt, self.generate_info_list, self.aggregate_info_list, 2,
+        gar = GenerateAggregateRankStep(generator_prompt, self.generate_info_list, self.aggregate_info_list, 1,
                                           judgement_prompt, self.judge_client_info_list).create_step(recorder)
         gar.record_step()
         ordered_response_list = gar.get_step_output().ordered_response_list
